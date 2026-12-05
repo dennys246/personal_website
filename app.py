@@ -278,16 +278,16 @@ def sitemap_xml():
     # (endpoint, changefreq, priority, lastmod). Bump lastmod when you edit a page;
     # it used to be stamped "today" on every crawl, which told crawlers nothing.
     pages = [
-        ("main", "weekly", "1.0", "2026-10-24"),
+        ("main", "weekly", "1.0", "2026-12-05"),
         ("about", "monthly", "0.8", "2026-10-15"),
         ("experiences", "monthly", "0.8", "2026-10-15"),
         ("papers", "monthly", "0.8", "2026-10-15"),
-        ("projects", "monthly", "0.8", "2026-10-24"),
+        ("projects", "monthly", "0.8", "2026-12-05"),
         ("ramblings", "monthly", "0.7", "2026-10-24"),
         ("contact", "monthly", "0.6", "2026-09-24"),
         ("perceptrons", "monthly", "0.6", "2026-09-24"),
         # Maxim — design essays (docs and evidence are on pymaxim.bio)
-        ("maxim", "monthly", "0.9", "2026-10-24"),
+        ("maxim", "monthly", "0.9", "2026-12-05"),
         ("maxim_release_1_0", "monthly", "0.8", "2026-09-24"),
         ("maxim_reachability", "monthly", "0.8", "2026-09-24"),
         ("maxim_engrams", "monthly", "0.8", "2026-10-24"),
@@ -295,8 +295,8 @@ def sitemap_xml():
         ("maxim_foundations", "monthly", "0.8", "2026-10-24"),
         ("maxim_verified", "monthly", "0.8", "2026-10-24"),
         ("maxim_sound_orientation", "monthly", "0.8", "2026-09-24"),
-        ("maxim_substrate_primary", "monthly", "0.8", "2026-10-24"),
-        ("maxim_hivemind", "monthly", "0.8", "2026-10-24"),
+        ("maxim_substrate_primary", "monthly", "0.8", "2026-12-05"),
+        ("maxim_hivemind", "monthly", "0.8", "2026-12-05"),
         ("maxim_agent_architecture", "monthly", "0.8", "2026-09-24"),
         ("maxim_math_cognition", "monthly", "0.8", "2026-09-24"),
         ("maxim_memory_systems", "monthly", "0.8", "2026-09-24"),
