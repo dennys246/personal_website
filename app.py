@@ -278,16 +278,16 @@ def sitemap_xml():
     # (endpoint, changefreq, priority, lastmod). Bump lastmod when you edit a page;
     # it used to be stamped "today" on every crawl, which told crawlers nothing.
     pages = [
-        ("main", "weekly", "1.0", "2026-12-17"),
+        ("main", "weekly", "1.0", "2026-12-23"),
         ("about", "monthly", "0.8", "2026-10-15"),
-        ("experiences", "monthly", "0.8", "2026-10-15"),
+        ("experiences", "monthly", "0.8", "2026-12-23"),
         ("papers", "monthly", "0.8", "2026-10-15"),
-        ("projects", "monthly", "0.8", "2026-12-17"),
+        ("projects", "monthly", "0.8", "2026-12-23"),
         ("ramblings", "monthly", "0.7", "2026-10-24"),
         ("contact", "monthly", "0.6", "2026-09-24"),
         ("perceptrons", "monthly", "0.6", "2026-09-24"),
         # Maxim — design essays (docs and evidence are on pymaxim.bio)
-        ("maxim", "monthly", "0.9", "2026-12-17"),
+        ("maxim", "monthly", "0.9", "2026-12-23"),
         ("maxim_release_1_0", "monthly", "0.8", "2026-09-24"),
         ("maxim_reachability", "monthly", "0.8", "2026-09-24"),
         ("maxim_engrams", "monthly", "0.8", "2026-10-24"),
