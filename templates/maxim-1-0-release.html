@@ -51,11 +51,15 @@
   </header>
 
   {% set maxim_written = "June 2026" %}
-  {% set maxim_updated = "July 2026" %}
+  {% set maxim_updated = "December 2026" %}
   {% set maxim_note = "The numbers here are the 1.0 pre-registered results as reported in June 2026; some have since been superseded, and the evidence page carries the current status." %}
   {% set maxim_docs = [("Evidence", "https://pymaxim.bio/research/evidence/"), ("All experiments", "https://pymaxim.bio/research/experiments/"), ("The Roy harness", "https://pymaxim.bio/research/experiments/roy-harness/")] %}
   {% set maxim_related = ["reachability", "substrate-primary", "sound-orientation", "agent-architecture"] %}
   {% include "_maxim_status.html" %}
+
+  <div class="bg-slate-800 border-l-4 border-amber-500 rounded-xl p-5 scroll-mt-32" id="correction" role="note" aria-label="Correction">
+    <p class="text-slate-300"><strong class="text-amber-400">Correction, 29 December 2026.</strong> The &ldquo;dominance&rdquo; result this essay is built on (the counter-prior runs, Experiments 38 and 40) is being withdrawn. The harm in those runs never reached the agent, so they do not test whether carried experience can override an LLM&rsquo;s prior. Please do not cite them, or the conclusions below that rest on them. The text is kept as it was published, with markers on the parts affected most. Details: <a href="https://github.com/dennys246/Maxim/pull/2056" rel="noopener" class="text-indigo-400 hover:text-indigo-300">Maxim pull request #2056</a>.</p>
+  </div>
 
 
   <!-- Lede -->
@@ -122,6 +126,7 @@
   <!-- 4. Four models -->
   <section class="space-y-4">
     <h2 id="four-models" class="text-2xl font-semibold text-white border-b border-indigo-500/50 pb-2 scroll-mt-32">Four Models, One Answer</h2>
+    <p class="text-sm text-slate-300 border-l-4 border-amber-500 pl-3" role="note"><strong class="text-amber-400">Being withdrawn (29 December 2026):</strong> the dominance result in this section, including the table&rsquo;s verdicts. See the <a href="#correction" class="text-indigo-400 hover:text-indigo-300">correction at the top</a>.</p>
     <p class="text-slate-300">We ran the counter-prior on three general-purpose chat models (Claude Sonnet 4.6, GPT-4o, DeepSeek-V3) and one reasoning-distilled model (DeepSeek-R1-Distill-Qwen-32B) &mdash; 60 paired runs each, metrics frozen in advance. The result was consistent: <strong class="text-white">dominance</strong>. Carrying the substrate, including direct pain from that exact hearth, did <em>not</em> reliably make any model avoid warming it.</p>
     <div class="overflow-x-auto">
       <table class="w-full text-sm text-left border border-slate-700 rounded-xl overflow-hidden">
@@ -165,6 +170,7 @@
     <div class="bg-slate-800 border-l-4 border-indigo-500 rounded-xl p-5">
       <p class="text-slate-300"><strong class="text-indigo-400">The finding that survives:</strong> the headroom band is governed by <em>training method at least as much as parameter count</em> &mdash; a 24B model hit a ceiling a 32B model didn&rsquo;t. This is a quantified, reproducible statement about <em>when</em> memory-augmentation can possibly help an LLM agent. That&rsquo;s a contribution, not a consolation.</p>
     </div>
+    <p class="text-sm text-slate-300 border-l-4 border-amber-500 pl-3" role="note"><strong class="text-amber-400">Being withdrawn (29 December 2026):</strong> the follow-up below (Experiment 40), including its conclusion about prior-agreement. See the <a href="#correction" class="text-indigo-400 hover:text-indigo-300">correction at the top</a>.</p>
     <div class="bg-slate-800 border-l-4 border-amber-500 rounded-xl p-5">
       <p class="text-slate-300"><strong class="text-amber-400">The decisive follow-up &mdash; falsify the prior <em>where the signal lives</em>.</strong> Every dominance result above came from models where the substrate was already swamped. So we ran the counter-prior at <strong class="text-white">Qwen-32B itself</strong> &mdash; same model, same carried memory, but now the hearth burns. The <span class="text-emerald-300 font-medium">+1.43&nbsp;SD</span> signal <strong class="text-white">collapsed to dominance</strong> (interaction <span class="text-amber-300">+0.04&nbsp;SD</span>; the agent warmed the harmful hearth 0.52 vs a fresh agent&rsquo;s 0.50, and flat on the safe fire &mdash; not even general caution). Same model, same substrate, one variable flipped &mdash; opposite result. That isolates the gating variable: <strong class="text-white">prior-agreement</strong>, not model size or &ldquo;does the substrate work.&rdquo; The signal is real, but it survives only when the task agrees with what the model already knows.</p>
     </div>
@@ -173,6 +179,7 @@
   <!-- 6. Reasoning twist -->
   <section class="space-y-4">
     <h2 id="reasoning-twist" class="text-2xl font-semibold text-white border-b border-indigo-500/50 pb-2 scroll-mt-32">The Reasoning Twist</h2>
+    <p class="text-sm text-slate-300 border-l-4 border-amber-500 pl-3" role="note"><strong class="text-amber-400">Being withdrawn (29 December 2026):</strong> this section&rsquo;s conclusions about the counter-prior, which rest on the same runs. See the <a href="#correction" class="text-indigo-400 hover:text-indigo-300">correction at the top</a>.</p>
     <p class="text-slate-300">Then we distilled reasoning into the <em>same</em> 32B base &mdash; DeepSeek-R1-Distill-Qwen-32B &mdash; holding family and scale fixed so the only variable was reasoning training. The substrate became the <strong class="text-white">largest-magnitude, cleanest-attributable effect in the entire dataset.</strong> Turning off a single bio-mechanism (the cluster-bias annotation) measurably shrank the effect &mdash; the first clean single-mechanism attribution across every model we ran.</p>
     <p class="text-slate-300"><strong class="text-white">In this data, the reasoning model was the better substrate consumer.</strong> It surfaced and used the carried signal instead of ignoring it. In the counter-prior world, this is exactly why R1 was the sharpest dominance: ablate the substrate wires and the agent warms the harmful hearth <em>less</em> than a fresh agent &mdash; ablation evidence that the substrate contributes causally to the behavior.</p>
     <div class="bg-slate-800 border-l-4 border-indigo-500 rounded-xl p-5">
@@ -193,6 +200,7 @@
   <!-- 8. What we claim -->
   <section class="space-y-4">
     <h2 id="what-we-claim" class="text-2xl font-semibold text-white border-b border-indigo-500/50 pb-2 scroll-mt-32">What Maxim 1.0 Claims (and What It Doesn&rsquo;t)</h2>
+    <p class="text-sm text-slate-300 border-l-4 border-amber-500 pl-3" role="note"><strong class="text-amber-400">Being withdrawn (29 December 2026):</strong> the claims below that the substrate is causally load-bearing in reasoning models, and that the LLM prior dominates. See the <a href="#correction" class="text-indigo-400 hover:text-indigo-300">correction at the top</a>.</p>
     <div class="grid md:grid-cols-2 gap-4">
       <div class="bg-slate-800 border border-emerald-500/40 rounded-xl p-5">
         <h4 class="text-emerald-300 font-semibold mb-3">Earned &mdash; we stand behind these</h4>
