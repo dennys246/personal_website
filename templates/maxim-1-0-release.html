@@ -51,11 +51,15 @@
   </header>
 
   {% set maxim_written = "June 2026" %}
-  {% set maxim_updated = "July 2026" %}
+  {% set maxim_updated = "December 2026" %}
   {% set maxim_note = "The numbers here are the 1.0 pre-registered results as reported in June 2026; some have since been superseded, and the evidence page carries the current status." %}
   {% set maxim_docs = [("Evidence", "https://pymaxim.bio/research/evidence/"), ("All experiments", "https://pymaxim.bio/research/experiments/"), ("The Roy harness", "https://pymaxim.bio/research/experiments/roy-harness/")] %}
   {% set maxim_related = ["reachability", "substrate-primary", "sound-orientation", "agent-architecture"] %}
   {% include "_maxim_status.html" %}
+
+  <div class="bg-slate-800 border-l-4 border-amber-500 rounded-xl p-5" role="note" aria-label="Correction">
+    <p class="text-slate-300"><strong class="text-amber-400">Correction, 29 December 2026.</strong> The &ldquo;dominance&rdquo; result this essay is built on (the counter-prior runs, Experiments 38 and 40) is being withdrawn. The harm in those runs never reached the agent, so they do not test whether carried experience can override an LLM&rsquo;s prior. Please do not cite them, or the conclusions below that rest on them. The text is kept as it was published. Details: <a href="https://github.com/dennys246/Maxim/pull/2056" rel="noopener" class="text-indigo-400 hover:text-indigo-300">Maxim pull request #2056</a>.</p>
+  </div>
 
 
   <!-- Lede -->
